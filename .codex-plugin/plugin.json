@@ -1,0 +1,36 @@
+{
+  "name": "taketrace",
+  "version": "0.4.0",
+  "description": "Local-first agentic video studio with reversible edits, persistent projects, and verified exports.",
+  "author": {
+    "name": "TakeTrace contributors"
+  },
+  "license": "MIT",
+  "keywords": [
+    "agentic-video",
+    "video-editing",
+    "local-first",
+    "reversible",
+    "verified-export",
+    "whisper"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "TakeTrace",
+    "shortDescription": "Edit by intent. Verify every cut.",
+    "longDescription": "A local-first agentic video studio. Codex plans and applies edits through a real timeline command system; projects stay local, every change remains undoable, and exports are verified before delivery.",
+    "developerName": "TakeTrace contributors",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "用 TakeTrace 剪辑这个本地视频，先给方案再执行",
+      "读取当前 TakeTrace 时间线，找出可以收紧节奏的片段",
+      "在 TakeTrace 中按字幕粗剪，重载验证后导出"
+    ],
+    "brandColor": "#7C3AED"
+  }
+}

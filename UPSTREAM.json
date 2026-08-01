@@ -1,0 +1,19 @@
+{
+  "repository": "https://github.com/opencut-app/opencut-classic",
+  "branch": "main",
+  "commit": "cf5e79e919144200294fb9fed22a222592a0aeea",
+  "tree": "33e71daa26b9116be28f32adc8c96a6f34103f48",
+  "gitArchiveSha256": "bcc0e9c7b854ed1836e4458a8a8ae55239da5e8f33d376922f1fbb4a3f16cd83",
+  "commitDate": "2026-05-17T18:07:21+02:00",
+  "trackedFiles": 1128,
+  "sourcePath": "upstream/OpenCut",
+  "sourceModified": false,
+  "license": {
+    "spdx": "MIT",
+    "path": "upstream/OpenCut/LICENSE"
+  },
+  "overlayPath": "overlay",
+  "overlayPurpose": "The TakeTrace product surface, a localhost-only Codex bridge, and audited local-runtime safety fixes. The overlay removes third-party runtime scripts, makes project state and saves fail-closed, preserves media metadata, and delegates edits to the original EditorCore command system.",
+  "compatibilityPatchPath": "patches/classic-compat.patch",
+  "compatibilityPatchPurpose": "Minimal fixes for verified stale OpenCut Classic call sites, fractional FPS preservation, media MIME persistence, and deterministic Next.js dependency resolution."
+}
