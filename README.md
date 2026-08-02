@@ -18,6 +18,15 @@ User -> Codex -> TakeTrace localhost bridge -> real EditorCore commands
 
 There is no Qwen, Gemini, external OpenAI API key, or Mr.Director `/api/chat` hop. Codex is the only Agent. TakeTrace keeps one timeline and rendering source of truth.
 
+Install it as a Codex Native plugin:
+
+```bash
+codex plugin marketplace add https://github.com/realgaoshengkai-coder/taketrace
+codex plugin add taketrace@taketrace
+```
+
+Then ask Codex to edit a local video with TakeTrace, approve the proposed edit plan, and let the installed skill drive the real editor and verified export.
+
 The local profile also removes React Scan, Databuddy, BotId, and Google-font loading from the runtime. No third-party JavaScript is automatically executed inside the editor origin, and Next telemetry is disabled by the service runner.
 
 ## Provenance
@@ -94,3 +103,5 @@ The editor foundation already ships local Whisper models through Transformers.js
 ## Attribution
 
 TakeTrace is independent and is not an official OpenCut product. OpenCut contributors own the upstream editor work. Exact provenance and the preserved MIT license are recorded in `UPSTREAM.json`, `upstream/OpenCut/LICENSE`, and the marketplace root `THIRD_PARTY_NOTICES.md`.
+
+For the 60-second, 3-minute, and deep-dive walkthrough, see [PORTFOLIO_NOTES.md](PORTFOLIO_NOTES.md).
